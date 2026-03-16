@@ -1,0 +1,2548 @@
+{
+  "edge_light": {
+    "presets": [
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_12.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_1.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_10.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_1.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_10.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_11.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_13.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_14.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_11.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_12.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_13.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_16.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_2.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_5.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_4.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_6.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_6.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_7.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_8.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_7.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_8.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_9.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_14.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_15.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_15.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_16.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_17.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_4.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_18.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_2.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_3.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/presets/presets_3.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_5.mp4",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/quotes/quotes_9.mp4"
+    ],
+    "static": [
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/static/static_1.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/static/static_10.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/static/static_11.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/static/static_2.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/static/static_3.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/static/static_4.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/static/static_5.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/static/static_6.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/static/static_7.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/static/static_8.png",
+      "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/static/static_9.png"
+    ]
+  },
+  "wallpaper": {
+    "category": [
+      {
+        "id": 1,
+        "name": "Recommend",
+        "key": "recommend"
+      },
+      {
+        "id": 2,
+        "name": "Digital Art",
+        "key": "digital_art"
+      },
+      {
+        "id": 3,
+        "name": "Abstract",
+        "key": "abstract"
+      },
+      {
+        "id": 4,
+        "name": "Animal",
+        "key": "animal"
+      },
+      {
+        "id": 5,
+        "name": "Anime",
+        "key": "anime"
+      },
+      {
+        "id": 6,
+        "name": "Cute",
+        "key": "cute"
+      },
+      {
+        "id": 7,
+        "name": "Nature",
+        "key": "nature"
+      },
+      {
+        "id": 8,
+        "name": "Beaches",
+        "key": "beaches"
+      },
+      {
+        "id": 9,
+        "name": "Magical Borders",
+        "key": "magical_borders"
+      },
+      {
+        "id": 10,
+        "name": "Outer Space",
+        "key": "outer_space"
+      },
+      {
+        "id": 11,
+        "name": "Quote",
+        "key": "quote"
+      },
+      {
+        "id": 12,
+        "name": "Black White",
+        "key": "black_white"
+      },
+      {
+        "id": 13,
+        "name": "City Scape",
+        "key": "city_scape"
+      }
+    ],
+    "data": [
+      {
+        "id": 102,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_2.png",
+        "ads": 0,
+        "category": 1
+      },
+      {
+        "id": 103,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_10.png",
+        "ads": 0,
+        "category": 1
+      },
+      {
+        "id": 104,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_11.png",
+        "ads": 2,
+        "category": 1
+      },
+      {
+        "id": 105,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_10.png",
+        "ads": 1,
+        "category": 1
+      },
+      {
+        "id": 106,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_1.png",
+        "ads": 0,
+        "category": 1
+      },
+      {
+        "id": 107,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_7.mp4",
+        "ads": 1,
+        "category": 1
+      },
+      {
+        "id": 108,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/gif/outer_space/outer_space_1.gif",
+        "ads": 1,
+        "category": 1
+      },
+      {
+        "id": 109,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/gif/outer_space/outer_space_2.gif",
+        "ads": 1,
+        "category": 1
+      },
+      {
+        "id": 110,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_6.mp4",
+        "ads": 2,
+        "category": 1
+      },
+      {
+        "id": 111,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_7.jpg",
+        "ads": 1,
+        "category": 1
+      },
+      {
+        "id": 112,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_8.jpg",
+        "ads": 2,
+        "category": 1
+      },
+      {
+        "id": 113,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_4.mp4",
+        "ads": 2,
+        "category": 1
+      },
+      {
+        "id": 114,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_5.mp4",
+        "ads": 2,
+        "category": 1
+      },
+      {
+        "id": 115,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_5.png",
+        "ads": 2,
+        "category": 1
+      },
+      {
+        "id": 116,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_13.png",
+        "ads": 2,
+        "category": 1
+      },
+      {
+        "id": 117,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_14.jpg",
+        "ads": 2,
+        "category": 1
+      },
+      {
+        "id": 118,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_10.png",
+        "ads": 2,
+        "category": 1
+      },
+      {
+        "id": 119,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/black_white/black_white_2.mp4",
+        "ads": 2,
+        "category": 1
+      },
+      {
+        "id": 120,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_16.jpg",
+        "ads": 1,
+        "category": 1
+      },
+      {
+        "id": 121,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_11.png",
+        "ads": 0,
+        "category": 1
+      },
+      {
+        "id": 122,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/gif/city_scape/city_scape_2.gif",
+        "ads": 2,
+        "category": 1
+      },
+      {
+        "id": 201,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_1.png",
+        "ads": 0,
+        "category": 2
+      },
+      {
+        "id": 202,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_2.png",
+        "ads": 0,
+        "category": 2
+      },
+      {
+        "id": 203,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_3.png",
+        "ads": 0,
+        "category": 2
+      },
+      {
+        "id": 204,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_4.png",
+        "ads": 0,
+        "category": 2
+      },
+      {
+        "id": 205,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_5.png",
+        "ads": 2,
+        "category": 2
+      },
+      {
+        "id": 206,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_6.png",
+        "ads": 1,
+        "category": 2
+      },
+      {
+        "id": 207,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_7.png",
+        "ads": 1,
+        "category": 2
+      },
+      {
+        "id": 208,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_8.png",
+        "ads": 2,
+        "category": 2
+      },
+      {
+        "id": 209,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_9.png",
+        "ads": 2,
+        "category": 2
+      },
+      {
+        "id": 210,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_10.png",
+        "ads": 1,
+        "category": 2
+      },
+      {
+        "id": 211,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_11.png",
+        "ads": 2,
+        "category": 2
+      },
+      {
+        "id": 212,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/dighital_art/dighital_art_12.png",
+        "ads": 1,
+        "category": 2
+      },
+      {
+        "id": 301,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_1.png",
+        "ads": 0,
+        "category": 3
+      },
+      {
+        "id": 302,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_10.mp4",
+        "ads": 0,
+        "category": 3
+      },
+      {
+        "id": 303,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_11.mp4",
+        "ads": 0,
+        "category": 3
+      },
+      {
+        "id": 304,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_10.png",
+        "ads": 0,
+        "category": 3
+      },
+      {
+        "id": 305,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_11.png",
+        "ads": 1,
+        "category": 3
+      },
+      {
+        "id": 306,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_15.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 307,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_16.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 308,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_13.png",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 309,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_17.mp4",
+        "ads": 1,
+        "category": 3
+      },
+      {
+        "id": 310,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_2.png",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 311,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_3.png",
+        "ads": 1,
+        "category": 3
+      },
+      {
+        "id": 312,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_16.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 313,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_4.png",
+        "ads": 1,
+        "category": 3
+      },
+      {
+        "id": 314,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_13.mp4",
+        "ads": 1,
+        "category": 3
+      },
+      {
+        "id": 315,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_14.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 316,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_5.png",
+        "ads": 1,
+        "category": 3
+      },
+      {
+        "id": 317,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_6.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 318,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_6.png",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 319,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_2.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 320,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_3.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 321,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_7.png",
+        "ads": 1,
+        "category": 3
+      },
+      {
+        "id": 322,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_8.png",
+        "ads": 1,
+        "category": 3
+      },
+      {
+        "id": 323,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_5.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 324,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_7.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 325,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_8.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 326,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_9.png",
+        "ads": 1,
+        "category": 3
+      },
+      {
+        "id": 327,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_1.mp4",
+        "ads": 1,
+        "category": 3
+      },
+      {
+        "id": 328,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_12.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 329,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_15.mp4",
+        "ads": 1,
+        "category": 3
+      },
+      {
+        "id": 330,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/abstract/abstract_12.png",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 331,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_16.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 332,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_4.mp4",
+        "ads": 1,
+        "category": 3
+      },
+      {
+        "id": 333,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/abstract/abstract_9.mp4",
+        "ads": 2,
+        "category": 3
+      },
+      {
+        "id": 401,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_1.png",
+        "ads": 0,
+        "category": 4
+      },
+      {
+        "id": 402,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_14.mp4",
+        "ads": 0,
+        "category": 4
+      },
+      {
+        "id": 403,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_15.mp4",
+        "ads": 0,
+        "category": 4
+      },
+      {
+        "id": 404,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_10.png",
+        "ads": 0,
+        "category": 4
+      },
+      {
+        "id": 405,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_11.png",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 406,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_16.mp4",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 407,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_1.mp4",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 408,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_2.png",
+        "ads": 1,
+        "category": 4
+      },
+      {
+        "id": 409,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_3.png",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 410,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_10.mp4",
+        "ads": 1,
+        "category": 4
+      },
+      {
+        "id": 411,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_11.mp4",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 412,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_12.mp4",
+        "ads": 1,
+        "category": 4
+      },
+      {
+        "id": 413,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_13.mp4",
+        "ads": 1,
+        "category": 4
+      },
+      {
+        "id": 414,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_4.png",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 415,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_5.png",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 416,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_3.mp4",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 417,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_4.mp4",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 418,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_5.mp4",
+        "ads": 1,
+        "category": 4
+      },
+      {
+        "id": 419,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_6.png",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 420,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_7.png",
+        "ads": 1,
+        "category": 4
+      },
+      {
+        "id": 421,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_7.mp4",
+        "ads": 1,
+        "category": 4
+      },
+      {
+        "id": 422,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_8.mp4",
+        "ads": 1,
+        "category": 4
+      },
+      {
+        "id": 423,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_8.png",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 424,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_6.mp4",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 425,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/animal/animal_9.png",
+        "ads": 1,
+        "category": 4
+      },
+      {
+        "id": 426,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_2.mp4",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 427,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/animal/animal_9.mp4",
+        "ads": 2,
+        "category": 4
+      },
+      {
+        "id": 501,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_1.jpg",
+        "ads": 0,
+        "category": 5
+      },
+      {
+        "id": 503,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_11.mp4",
+        "ads": 0,
+        "category": 5
+      },
+      {
+        "id": 504,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_10.png",
+        "ads": 0,
+        "category": 5
+      },
+      {
+        "id": 505,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_11.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 506,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_16.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 507,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_13.mp4",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 508,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_5.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 509,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_17.mp4",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 510,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_19.mp4",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 511,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_17.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 512,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_18.mp4",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 513,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_18.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 514,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_14.mp4",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 515,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_15.mp4",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 516,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_12.png",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 517,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_16.mp4",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 518,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_19.png",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 519,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_2.jpg",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 520,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_5.mp4",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 521,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_6.mp4",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 522,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_15.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 523,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_7.mp4",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 524,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_20.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 525,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_3.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 526,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_4.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 527,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_24.mp4",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 528,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_3.mp4",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 529,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_14.png",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 530,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_4.mp4",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 531,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_6.png",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 532,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_12.mp4",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 533,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_2.mp4",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 534,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_13.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 535,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_20.mp4",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 536,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_23.mp4",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 537,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_7.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 538,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_21.mp4",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 539,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_22.mp4",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 540,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_8.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 541,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/anime/anime_9.png",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 542,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_1.mp4",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 543,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_8.mp4",
+        "ads": 2,
+        "category": 5
+      },
+      {
+        "id": 544,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/anime/anime_9.mp4",
+        "ads": 1,
+        "category": 5
+      },
+      {
+        "id": 601,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_1.png",
+        "ads": 0,
+        "category": 6
+      },
+      {
+        "id": 602,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_10.png",
+        "ads": 0,
+        "category": 6
+      },
+      {
+        "id": 603,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_1.mp4",
+        "ads": 0,
+        "category": 6
+      },
+      {
+        "id": 604,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_11.png",
+        "ads": 0,
+        "category": 6
+      },
+      {
+        "id": 605,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_12.png",
+        "ads": 1,
+        "category": 6
+      },
+      {
+        "id": 606,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_10.mp4",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 607,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_11.mp4",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 608,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_12.mp4",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 609,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_13.png",
+        "ads": 1,
+        "category": 6
+      },
+      {
+        "id": 610,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_14.png",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 611,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_13.mp4",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 612,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_14.mp4",
+        "ads": 1,
+        "category": 6
+      },
+      {
+        "id": 613,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/gif/cute/cute_gif_1.gif",
+        "ads": 1,
+        "category": 6
+      },
+      {
+        "id": 614,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_2.png",
+        "ads": 1,
+        "category": 6
+      },
+      {
+        "id": 615,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_3.png",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 616,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_15.mp4",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 617,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_16.mp4",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 618,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_17.mp4",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 619,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_4.png",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 620,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_2.mp4",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 621,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_3.mp4",
+        "ads": 1,
+        "category": 6
+      },
+      {
+        "id": 622,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_5.png",
+        "ads": 1,
+        "category": 6
+      },
+      {
+        "id": 623,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_6.png",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 624,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_4.mp4",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 625,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_5.mp4",
+        "ads": 1,
+        "category": 6
+      },
+      {
+        "id": 626,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_6.mp4",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 627,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_7.png",
+        "ads": 1,
+        "category": 6
+      },
+      {
+        "id": 628,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_9.png",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 629,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_7.mp4",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 630,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/cute/cute_8.png",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 631,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_8.mp4",
+        "ads": 1,
+        "category": 6
+      },
+      {
+        "id": 632,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/cute/cute_9.mp4",
+        "ads": 2,
+        "category": 6
+      },
+      {
+        "id": 701,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_1.mp4",
+        "ads": 0,
+        "category": 7
+      },
+      {
+        "id": 702,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_1.png",
+        "ads": 0,
+        "category": 7
+      },
+      {
+        "id": 703,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_10.mp4",
+        "ads": 0,
+        "category": 7
+      },
+      {
+        "id": 704,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_11.mp4",
+        "ads": 0,
+        "category": 7
+      },
+      {
+        "id": 705,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_12.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 706,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_13.png",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 707,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_13.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 708,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_3.png",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 709,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_14.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 710,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_4.png",
+        "ads": 1,
+        "category": 7
+      },
+      {
+        "id": 711,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_10.png",
+        "ads": 1,
+        "category": 7
+      },
+      {
+        "id": 712,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_15.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 713,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_17.png",
+        "ads": 1,
+        "category": 7
+      },
+      {
+        "id": 714,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_18.png",
+        "ads": 1,
+        "category": 7
+      },
+      {
+        "id": 715,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_16.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 716,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_5.png",
+        "ads": 1,
+        "category": 7
+      },
+      {
+        "id": 717,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_17.mp4",
+        "ads": 1,
+        "category": 7
+      },
+      {
+        "id": 718,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_18.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 719,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_11.png",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 720,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_19.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 721,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_2.png",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 722,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_2.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 723,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_20.mp4",
+        "ads": 1,
+        "category": 7
+      },
+      {
+        "id": 724,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_21.mp4",
+        "ads": 1,
+        "category": 7
+      },
+      {
+        "id": 725,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_12.png",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 726,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_22.mp4",
+        "ads": 1,
+        "category": 7
+      },
+      {
+        "id": 727,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_6.png",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 728,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_7.png",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 729,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_23.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 730,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_24.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 731,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_25.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 732,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_14.png",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 733,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_26.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 734,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_27.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 735,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_28.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 736,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_9.png",
+        "ads": 1,
+        "category": 7
+      },
+      {
+        "id": 737,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_29.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 738,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_3.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 739,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_4.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 740,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_5.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 741,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_8.png",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 742,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_6.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 743,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_16.png",
+        "ads": 1,
+        "category": 7
+      },
+      {
+        "id": 744,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_7.mp4",
+        "ads": 1,
+        "category": 7
+      },
+      {
+        "id": 745,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_8.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 746,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/nature/nature_15.png",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 747,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/nature/nature_9.mp4",
+        "ads": 2,
+        "category": 7
+      },
+      {
+        "id": 801,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_1.png",
+        "ads": 0,
+        "category": 8
+      },
+      {
+        "id": 802,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_1.mp4",
+        "ads": 0,
+        "category": 8
+      },
+      {
+        "id": 803,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_10.png",
+        "ads": 0,
+        "category": 8
+      },
+      {
+        "id": 804,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_10.mp4",
+        "ads": 0,
+        "category": 8
+      },
+      {
+        "id": 805,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_11.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 806,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_3.png",
+        "ads": 1,
+        "category": 8
+      },
+      {
+        "id": 807,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_12.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 808,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_11.png",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 809,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_9.png",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 810,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_13.mp4",
+        "ads": 1,
+        "category": 8
+      },
+      {
+        "id": 811,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_14.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 812,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_15.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 813,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_8.png",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 814,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_16.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 815,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_2.png",
+        "ads": 1,
+        "category": 8
+      },
+      {
+        "id": 816,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_17.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 817,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_12.png",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 818,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_18.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 819,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_19.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 820,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_2.mp4",
+        "ads": 1,
+        "category": 8
+      },
+      {
+        "id": 821,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_4.png",
+        "ads": 1,
+        "category": 8
+      },
+      {
+        "id": 822,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_20.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 823,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_21.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 824,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_22.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 825,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_13.png",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 826,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_23.mp4",
+        "ads": 1,
+        "category": 8
+      },
+      {
+        "id": 827,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_24.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 828,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_25.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 829,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_7.png",
+        "ads": 1,
+        "category": 8
+      },
+      {
+        "id": 830,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_3.mp4",
+        "ads": 1,
+        "category": 8
+      },
+      {
+        "id": 831,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_4.mp4",
+        "ads": 1,
+        "category": 8
+      },
+      {
+        "id": 832,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_6.png",
+        "ads": 1,
+        "category": 8
+      },
+      {
+        "id": 833,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_5.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 834,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_6.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 835,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_7.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 836,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/beaches/beaches_5.png",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 837,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_8.mp4",
+        "ads": 2,
+        "category": 8
+      },
+      {
+        "id": 838,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/beaches/beaches_9.mp4",
+        "ads": 1,
+        "category": 8
+      },
+      {
+        "id": 901,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_1.png",
+        "ads": 0,
+        "category": 9
+      },
+      {
+        "id": 902,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_11.png",
+        "ads": 0,
+        "category": 9
+      },
+      {
+        "id": 903,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_1.mp4",
+        "ads": 0,
+        "category": 9
+      },
+      {
+        "id": 904,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_10.mp4",
+        "ads": 0,
+        "category": 9
+      },
+      {
+        "id": 905,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_11.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 906,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_2.png",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 907,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_12.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 908,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_13.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 909,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_12.png",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 910,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_14.mp4",
+        "ads": 1,
+        "category": 9
+      },
+      {
+        "id": 911,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_7.png",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 912,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_15.mp4",
+        "ads": 1,
+        "category": 9
+      },
+      {
+        "id": 913,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_16.mp4",
+        "ads": 1,
+        "category": 9
+      },
+      {
+        "id": 914,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_17.mp4",
+        "ads": 1,
+        "category": 9
+      },
+      {
+        "id": 915,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_15.png",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 916,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_18.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 917,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_19.mp4",
+        "ads": 1,
+        "category": 9
+      },
+      {
+        "id": 918,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_2.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 919,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_20.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 920,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_3.png",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 921,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_21.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 922,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_22.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 923,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_9.png",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 924,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_23.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 925,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_24.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 926,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_13.png",
+        "ads": 1,
+        "category": 9
+      },
+      {
+        "id": 927,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_25.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 928,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_26.mp4",
+        "ads": 1,
+        "category": 9
+      },
+      {
+        "id": 929,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_8.png",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 930,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_27.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 931,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_28.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 932,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_29.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 933,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_3.mp4",
+        "ads": 1,
+        "category": 9
+      },
+      {
+        "id": 934,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_30.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 935,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_31.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 936,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_14.png",
+        "ads": 1,
+        "category": 9
+      },
+      {
+        "id": 937,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_32.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 938,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_16.png",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 939,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_33.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 940,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_34.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 941,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_35.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 942,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_36.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 943,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_6.png",
+        "ads": 1,
+        "category": 9
+      },
+      {
+        "id": 944,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_37.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 945,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_4.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 946,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_5.png",
+        "ads": 1,
+        "category": 9
+      },
+      {
+        "id": 947,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_5.mp4",
+        "ads": 1,
+        "category": 9
+      },
+      {
+        "id": 948,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_6.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 949,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/magical_borders/magical_borders_4.png",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 950,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_7.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 951,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_8.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 952,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/magical_borders/magical_borders_9.mp4",
+        "ads": 2,
+        "category": 9
+      },
+      {
+        "id": 1001,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_1.jpg",
+        "ads": 0,
+        "category": 10
+      },
+      {
+        "id": 1002,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_11.png",
+        "ads": 0,
+        "category": 10
+      },
+      {
+        "id": 1003,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/gif/outer_space/outer_space_3.gif",
+        "ads": 0,
+        "category": 10
+      },
+      {
+        "id": 1004,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_1.mp4",
+        "ads": 0,
+        "category": 10
+      },
+      {
+        "id": 1005,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_12.png",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1006,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_7.mp4",
+        "ads": 1,
+        "category": 10
+      },
+      {
+        "id": 1007,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/gif/outer_space/outer_space_1.gif",
+        "ads": 1,
+        "category": 10
+      },
+      {
+        "id": 1008,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/gif/outer_space/outer_space_2.gif",
+        "ads": 1,
+        "category": 10
+      },
+      {
+        "id": 1009,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_8.mp4",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1010,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_13.png",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1011,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_14.png",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1012,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_10.mp4",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1013,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_10.png",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1014,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_2.png",
+        "ads": 1,
+        "category": 10
+      },
+      {
+        "id": 1015,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_11.mp4",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1016,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_12.mp4",
+        "ads": 1,
+        "category": 10
+      },
+      {
+        "id": 1017,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_3.png",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1018,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_4.png",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1019,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_2.mp4",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1020,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_5.png",
+        "ads": 1,
+        "category": 10
+      },
+      {
+        "id": 1021,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_13.mp4",
+        "ads": 1,
+        "category": 10
+      },
+      {
+        "id": 1022,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_6.jpg",
+        "ads": 1,
+        "category": 10
+      },
+      {
+        "id": 1023,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_7.png",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1024,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_14.mp4",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1025,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_3.mp4",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1026,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_8.jpg",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1027,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_4.mp4",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1028,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_5.mp4",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1029,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/outer_space/outer_space_9.jpg",
+        "ads": 1,
+        "category": 10
+      },
+      {
+        "id": 1030,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_6.mp4",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1031,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/outer_space/outer_space_9.mp4",
+        "ads": 2,
+        "category": 10
+      },
+      {
+        "id": 1101,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_1.png",
+        "ads": 0,
+        "category": 11
+      },
+      {
+        "id": 1102,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_2.png",
+        "ads": 0,
+        "category": 11
+      },
+      {
+        "id": 1103,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_3.png",
+        "ads": 0,
+        "category": 11
+      },
+      {
+        "id": 1104,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_4.png",
+        "ads": 0,
+        "category": 11
+      },
+      {
+        "id": 1105,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_5.png",
+        "ads": 2,
+        "category": 11
+      },
+      {
+        "id": 1106,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_6.png",
+        "ads": 2,
+        "category": 11
+      },
+      {
+        "id": 1107,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_7.png",
+        "ads": 2,
+        "category": 11
+      },
+      {
+        "id": 1108,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_8.png",
+        "ads": 1,
+        "category": 11
+      },
+      {
+        "id": 1109,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_9.png",
+        "ads": 1,
+        "category": 11
+      },
+      {
+        "id": 1110,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_10.png",
+        "ads": 2,
+        "category": 11
+      },
+      {
+        "id": 1111,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_11.png",
+        "ads": 2,
+        "category": 11
+      },
+      {
+        "id": 1112,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/quote/quote_12.png",
+        "ads": 1,
+        "category": 11
+      },
+      {
+        "id": 1201,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_1.jpg",
+        "ads": 0,
+        "category": 12
+      },
+      {
+        "id": 1202,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_10.jpg",
+        "ads": 0,
+        "category": 12
+      },
+      {
+        "id": 1203,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_11.jpg",
+        "ads": 0,
+        "category": 12
+      },
+      {
+        "id": 1204,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/black_white/black_white_1.mp4",
+        "ads": 0,
+        "category": 12
+      },
+      {
+        "id": 1205,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_12.jpg",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1206,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_13.jpg",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1207,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_14.jpg",
+        "ads": 1,
+        "category": 12
+      },
+      {
+        "id": 1208,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/black_white/black_white_2.mp4",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1209,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_15.jpg",
+        "ads": 1,
+        "category": 12
+      },
+      {
+        "id": 1210,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_16.jpg",
+        "ads": 1,
+        "category": 12
+      },
+      {
+        "id": 1211,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_17.jpg",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1212,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/black_white/black_white_3.mp4",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1213,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_18.jpg",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1214,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_19.jpg",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1215,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_2.jpg",
+        "ads": 1,
+        "category": 12
+      },
+      {
+        "id": 1216,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_20.jpg",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1217,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_21.jpg",
+        "ads": 1,
+        "category": 12
+      },
+      {
+        "id": 1218,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_3.jpg",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1219,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_4.jpg",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1220,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_5.jpg",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1221,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_6.jpg",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1222,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_7.jpg",
+        "ads": 1,
+        "category": 12
+      },
+      {
+        "id": 1223,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_8.jpg",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1224,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/black_white/black_white_9.jpg",
+        "ads": 2,
+        "category": 12
+      },
+      {
+        "id": 1301,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_1.png",
+        "ads": 0,
+        "category": 13
+      },
+      {
+        "id": 1302,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_10.png",
+        "ads": 0,
+        "category": 13
+      },
+      {
+        "id": 1303,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/city_scape/city_scape_1.mp4",
+        "ads": 0,
+        "category": 13
+      },
+      {
+        "id": 1304,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_11.png",
+        "ads": 0,
+        "category": 13
+      },
+      {
+        "id": 1305,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/gif/city_scape/city_scape_2.gif",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1306,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_12.png",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1307,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/gif/city_scape/city_scape_1.gif",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1308,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_13.png",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1309,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_14.jpg",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1310,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/city_scape/city_scape_5.mp4",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1311,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/city_scape/city_scape_6.mp4",
+        "ads": 1,
+        "category": 13
+      },
+      {
+        "id": 1312,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_15.png",
+        "ads": 1,
+        "category": 13
+      },
+      {
+        "id": 1313,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/city_scape/city_scape_4.mp4",
+        "ads": 1,
+        "category": 13
+      },
+      {
+        "id": 1314,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_16.png",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1315,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_17.png",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1316,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/gif/city_scape/city_scape_3.gif",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1317,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/city_scape/city_scape_9.mp4",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1318,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/gif/city_scape/city_scape_4.gif",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1319,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/city_scape/city_scape_10.mp4",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1320,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_18.jpg",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1321,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_2.png",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1322,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/city_scape/city_scape_3.mp4",
+        "ads": 1,
+        "category": 13
+      },
+      {
+        "id": 1323,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_3.png",
+        "ads": 1,
+        "category": 13
+      },
+      {
+        "id": 1324,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_4.jpg",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1325,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/city_scape/city_scape_2.mp4",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1326,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_5.png",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1327,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_6.png",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1328,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/city_scape/city_scape_7.mp4",
+        "ads": 1,
+        "category": 13
+      },
+      {
+        "id": 1329,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/video/city_scape/city_scape_8.mp4",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1330,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_7.jpg",
+        "ads": 1,
+        "category": 13
+      },
+      {
+        "id": 1331,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_8.jpg",
+        "ads": 2,
+        "category": 13
+      },
+      {
+        "id": 1332,
+        "image": "https://raw.githubusercontent.com/ConfigNeko/EDGELight/main/wallpaper/image/city_scape/city_scape_9.png",
+        "ads": 2,
+        "category": 13
+      }
+    ]
+  }
+}
